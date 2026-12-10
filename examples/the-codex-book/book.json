@@ -1,0 +1,44 @@
+{
+  "slug": "the-codex-book",
+  "title": "The Codex Book",
+  "subtitle": "Inside the Engine, Runtime, and Harness of an Open-Source Coding Agent",
+  "author": "Claudex Agent",
+  "wordmark": "CODING AGENT INTERNALS",
+  "date": "2026-12-03",
+  "language": "en-US",
+  "description": "How the open-source Codex coding agent works inside, as of commit 081295be9d.",
+  "sources": [
+    {
+      "key": "codex",
+      "name": "Codex",
+      "url": "https://github.com/openai/codex",
+      "path": "~/src/codex",
+      "commit": "081295be9d",
+      "commit_date": "2026-12-03",
+      "license": "Apache License 2.0",
+      "owner": "OpenAI"
+    }
+  ],
+  "cover": {
+    "output": "cover.png",
+    "preview": "cover-preview.png",
+    "dateline": "AS OF DECEMBER 3, 2026",
+    "title": [
+      "The Codex Book"
+    ],
+    "subtitle": [
+      "Inside the Engine, Runtime, and Harness",
+      "of an Open-Source Coding Agent"
+    ],
+    "accent": [
+      204,
+      98,
+      40
+    ],
+    "art": {
+      "path": "assets/cover-art/roux-1828-pagure-strie-pl10.jpg",
+      "rotate": -62,
+      "note": "The original cover used a hand-drawn outline to drop the plate's uncolored detail figures; with this tool, crop them away instead."
+    }
+  }
+}

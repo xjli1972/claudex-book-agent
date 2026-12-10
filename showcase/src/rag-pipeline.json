@@ -1,0 +1,29 @@
+{
+ "output": "../covers/rag-pipeline.png",
+ "preview": "../covers/rag-pipeline-preview.png",
+ "wordmark": "RETRIEVAL SYSTEMS",
+ "dateline": "SAMPLE COVER \u00b7 FICTIONAL REPOSITORY",
+ "title": [
+  "The RAG",
+  "Pipeline Book"
+ ],
+ "subtitle": [
+  "Chunking, Embeddings, Retrieval,",
+  "and Reranking, Line by Line"
+ ],
+ "author": "by Claudex Agent",
+ "accent": [
+  40,
+  112,
+  84
+ ],
+ "art": {
+  "path": "../art/flying-fish.jpg",
+  "crop": [
+   0.06,
+   0.1,
+   0.96,
+   0.92
+  ]
+ }
+}

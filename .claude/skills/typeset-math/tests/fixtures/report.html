@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Math \(not here\)</title>
+<style>.x::after { content: "\(css\)"; }</style></head>
+<body>
+<h1>Report with math</h1>
+<p>Inline: \(a &lt; b\) and \(\sigma(z) = \frac{1}{1+e^{-z}}\). It costs $5 to run.</p>
+<p>Display with an aligned block:</p>
+\[
+\begin{aligned}
+\nabla_\theta \mathcal{L} &amp;= \frac{1}{N}\sum_{n} \nabla_\theta \ell_n \\
+\theta &amp;\leftarrow \theta - \eta \nabla_\theta \mathcal{L}
+\end{aligned}
+\]
+<p>Dollar display: $$\operatorname{softmax}(z)_i = \frac{e^{z_i}}{\sum_j e^{z_j}}$$</p>
+<pre>\(pre is never typeset\)</pre>
+<p><code>$$code is never typeset$$</code> and <a title="\(attr\)" href="#">a link</a>.</p>
+<script>const s = "\\(script is never typeset\\)";</script>
+</body></html>

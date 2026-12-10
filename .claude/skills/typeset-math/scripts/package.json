@@ -1,0 +1,8 @@
+{
+  "name": "typeset-math-runtime",
+  "private": true,
+  "description": "Pinned MathJax runtime for the typeset-math skill. Installed by install.sh outside the skill folder.",
+  "dependencies": {
+    "mathjax": "4.1.3"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": 3,
+  "diagram_type": "lifecycle",
+  "meta": {
+    "title": "The life of one turn",
+    "output": "diagrams/html/ch05-turn-lifecycle.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "mainPath": [
+    "idle",
+    "preparing",
+    "sampling",
+    "decide",
+    "finishing",
+    "complete"
+  ],
+  "states": [
+    {
+      "id": "idle",
+      "type": "start",
+      "label": "Idle",
+      "sublabel": "no ActiveTurn",
+      "step": "01"
+    },
+    {
+      "id": "preparing",
+      "type": "active",
+      "label": "Preparing",
+      "sublabel": "record input",
+      "step": "02"
+    },
+    {
+      "id": "sampling",
+      "type": "active",
+      "label": "Sampling",
+      "sublabel": "stream, tools",
+      "step": "03"
+    },
+    {
+      "id": "decide",
+      "type": "decision",
+      "label": "Follow-up?",
+      "sublabel": "needs_follow_up",
+      "step": "04"
+    },
+    {
+      "id": "finishing",
+      "type": "active",
+      "label": "Finishing",
+      "sublabel": "finalize",
+      "step": "05"
+    },
+    {
+      "id": "complete",
+      "type": "success",
+      "label": "TurnComplete",
+      "sublabel": "terminal event",
+      "step": "06"
+    },
+    {
+      "id": "compacting",
+      "type": "active",
+      "label": "Compacting",
+      "sublabel": "mid-turn"
+    },
+    {
+      "id": "aborted",
+      "type": "failure",
+      "label": "TurnAborted",
+      "sublabel": "interrupted, replaced"
+    },
+    {
+      "id": "cancelling",
+      "type": "waiting",
+      "label": "Cancelling",
+      "sublabel": "100 ms grace"
+    },
+    {
+      "id": "steered",
+      "type": "waiting",
+      "label": "Steered",
+      "sublabel": "pending input"
+    }
+  ],
+  "transitions": [
+    {
+      "id": "t1",
+      "from": "idle",
+      "to": "preparing",
+      "label": "start"
+    },
+    {
+      "id": "t3",
+      "from": "preparing",
+      "to": "sampling",
+      "label": "send"
+    },
+    {
+      "id": "t4",
+      "from": "sampling",
+      "to": "decide",
+      "label": "drained"
+    },
+    {
+      "id": "t6",
+      "from": "decide",
+      "to": "sampling",
+      "label": "f true",
+      "variant": "dashed"
+    },
+    {
+      "id": "t7",
+      "from": "decide",
+      "to": "compacting",
+      "label": "roll over"
+    },
+    {
+      "id": "t8",
+      "from": "compacting",
+      "to": "sampling",
+      "label": "continue",
+      "variant": "dashed"
+    },
+    {
+      "id": "t9",
+      "from": "decide",
+      "to": "finishing",
+      "label": "f false"
+    },
+    {
+      "id": "t11",
+      "from": "finishing",
+      "to": "complete",
+      "label": "emit"
+    },
+    {
+      "id": "t12",
+      "from": "sampling",
+      "to": "cancelling",
+      "label": "interrupt",
+      "variant": "security"
+    },
+    {
+      "id": "t13",
+      "from": "cancelling",
+      "to": "aborted",
+      "label": "stopped",
+      "variant": "security"
+    },
+    {
+      "id": "t10",
+      "from": "finishing",
+      "to": "steered",
+      "label": "late steer",
+      "variant": "dashed"
+    },
+    {
+      "id": "t14",
+      "from": "steered",
+      "to": "sampling",
+      "label": "run_turns",
+      "variant": "dashed"
+    }
+  ]
+}

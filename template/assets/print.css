@@ -1,0 +1,63 @@
+/* Book print additions for the PDF. Loaded after epub.css. */
+@page {
+  size: 7in 9.25in;
+  margin: 0.75in 0.7in 0.8in 0.7in;
+  @bottom-center {
+    content: counter(page);
+    font-family: "Avenir Next", "Helvetica Neue", sans-serif;
+    font-size: 8.5pt;
+    color: #777;
+  }
+}
+@page front { @bottom-center { content: none; } }
+
+html { font-size: 10.2pt; }
+body { margin: 0; }
+
+/* Title page (build_pdf.sh adds the cover as a separate full-bleed page) */
+div.title-page { page: front; break-after: page; text-align: center; padding-top: 1.6in; }
+div.title-page .wordmark {
+  font-family: "Avenir Next", sans-serif; font-weight: 700; letter-spacing: 0.12em;
+  color: #d3002d; font-size: 1.05em; margin-bottom: 2.2em; text-align: center;
+}
+div.title-page h1.book-title {
+  border-bottom: none; font-size: 2.6em; margin: 0 0 0.3em 0; color: #111; text-align: center;
+  break-before: auto;
+}
+div.title-page p { text-align: center; }
+div.title-page .subtitle {
+  font-family: "Avenir Next Condensed", "Avenir Next", sans-serif; font-size: 1.35em;
+  color: #cc6228; margin-bottom: 2.4em;
+}
+div.title-page .author { font-family: "Avenir Next", sans-serif; font-size: 1.2em; font-weight: 600; }
+div.title-page .rights {
+  margin-top: 3.5em; font-family: "Avenir Next", sans-serif; font-size: 0.82em; color: #888;
+}
+
+/* Table of contents */
+nav#TOC { page: front; break-after: page; font-family: "Avenir Next", "Helvetica Neue", sans-serif; }
+nav#TOC::before {
+  content: "Contents"; display: block; font-size: 1.75em; font-weight: 600; color: #111;
+  border-bottom: 3px solid #d3002d; padding-bottom: 0.35em; margin-bottom: 0.8em;
+}
+nav#TOC ul { list-style: none; padding-left: 0; margin: 0; }
+nav#TOC > ul > li { margin: 0.35em 0; font-weight: 600; font-size: 0.95em; }
+nav#TOC ul ul { padding-left: 1.2em; }
+nav#TOC ul ul li { font-weight: 400; font-size: 0.86em; margin: 0.12em 0; color: #444; }
+nav#TOC a { color: #1b1b1b; }
+
+/* Chapters and parts start on a new page */
+h1 { break-before: page; }
+h1.part { margin-top: 2.6in; }
+h2, h3 { break-after: avoid; }
+figure, table, pre, div.bigidea, div.status, div.note, div.pitfall, div.tryit { break-inside: avoid; }
+figure img { max-height: 6.4in; object-fit: contain; }
+pre { font-size: 0.74em; }
+table { font-size: 0.78em; }
+a { color: inherit; }
+header#title-block-header { display: none; }
+
+/* In one long HTML file every paragraph after a part title is its sibling; restyle only the
+   part's own line, not the whole book. */
+h1.part ~ p { text-align: left; font-style: normal; color: #1b1b1b; }
+h1.part + p { text-align: center; font-style: italic; color: #555; }

@@ -1,0 +1,34 @@
+{
+ "output": "../covers/tokenizer.png",
+ "preview": "../covers/tokenizer-preview.png",
+ "wordmark": "LANGUAGE MODEL INTERNALS",
+ "dateline": "SAMPLE COVER \u00b7 FICTIONAL REPOSITORY",
+ "title": [
+  "The Tokenizer",
+  "Book"
+ ],
+ "subtitle": [
+  "Byte-Pair Encoding",
+  "from Training to Runtime"
+ ],
+ "author": "by Claudex Agent",
+ "accent": [
+  124,
+  60,
+  110
+ ],
+ "art": {
+  "path": "../art/hummingbirds.jpg",
+  "crop": [
+   0.1,
+   0.08,
+   0.92,
+   0.84
+  ],
+  "keep": "all",
+  "min_area": 0.002,
+  "fill_holes": false,
+  "threshold": 30,
+  "drop_light_gray": true
+ }
+}

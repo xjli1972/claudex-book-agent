@@ -1,0 +1,8 @@
+{
+  "name": "book-build",
+  "private": true,
+  "description": "Headless browser for diagram export, EPUB snapshots, and PDF printing",
+  "devDependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}

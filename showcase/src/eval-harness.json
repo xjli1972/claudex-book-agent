@@ -1,0 +1,32 @@
+{
+ "output": "../covers/eval-harness.png",
+ "preview": "../covers/eval-harness-preview.png",
+ "wordmark": "LLM EVALUATION",
+ "dateline": "SAMPLE COVER \u00b7 FICTIONAL REPOSITORY",
+ "title": [
+  "The Eval",
+  "Harness Book"
+ ],
+ "subtitle": [
+  "Datasets, Graders, and Metrics",
+  "for LLM Applications"
+ ],
+ "author": "by Claudex Agent",
+ "accent": [
+  150,
+  84,
+  40
+ ],
+ "art": {
+  "path": "../art/tawny-owl.jpg",
+  "crop": [
+   0.12,
+   0.08,
+   0.88,
+   0.74
+  ],
+  "drop_light_gray": true,
+  "gray_sat": 0.22,
+  "gray_min": 135
+ }
+}

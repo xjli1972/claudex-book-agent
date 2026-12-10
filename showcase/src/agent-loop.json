@@ -1,0 +1,30 @@
+{
+ "output": "../covers/agent-loop.png",
+ "preview": "../covers/agent-loop-preview.png",
+ "wordmark": "AGENT FRAMEWORK INTERNALS",
+ "dateline": "SAMPLE COVER \u00b7 FICTIONAL REPOSITORY",
+ "title": [
+  "The Agent",
+  "Loop Book"
+ ],
+ "subtitle": [
+  "Planning, Tool Calls, and Memory",
+  "in an Open-Source Agent Framework"
+ ],
+ "author": "by Claudex Agent",
+ "accent": [
+  196,
+  72,
+  32
+ ],
+ "art": {
+  "path": "../art/goldfish.jpg",
+  "crop": [
+   0.06,
+   0.12,
+   0.96,
+   0.92
+  ],
+  "rotate": 0
+ }
+}

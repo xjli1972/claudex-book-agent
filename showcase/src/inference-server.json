@@ -1,0 +1,29 @@
+{
+ "output": "../covers/inference-server.png",
+ "preview": "../covers/inference-server-preview.png",
+ "wordmark": "LLM SERVING INTERNALS",
+ "dateline": "SAMPLE COVER \u00b7 FICTIONAL REPOSITORY",
+ "title": [
+  "The Inference",
+  "Server Book"
+ ],
+ "subtitle": [
+  "Batching, KV Caches, and Scheduling",
+  "in an LLM Serving Engine"
+ ],
+ "author": "by Claudex Agent",
+ "accent": [
+  46,
+  110,
+  140
+ ],
+ "art": {
+  "path": "../art/pufferfish.jpg",
+  "crop": [
+   0.06,
+   0.12,
+   0.96,
+   0.92
+  ]
+ }
+}
